@@ -1,0 +1,17 @@
+{
+  "name": "hono-share-demo",
+  "version": "1.0.0",
+  "description": "Vue + Hono + Supabase + Cloudflare Workers 多人聊天室 Demo",
+  "private": true,
+  "scripts": {
+    "dev:frontend": "pnpm --filter frontend dev",
+    "dev:worker": "pnpm --filter worker dev",
+    "dev": "pnpm --parallel --filter frontend --filter worker dev",
+    "build:frontend": "pnpm --filter frontend build",
+    "build:worker": "pnpm --filter worker build",
+    "deploy:worker": "pnpm --filter worker deploy"
+  },
+  "keywords": ["vue", "hono", "supabase", "cloudflare-workers", "chat"],
+  "author": "",
+  "license": "MIT"
+}

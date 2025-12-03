@@ -1,0 +1,5 @@
+# pnpm workspace 配置
+# 定义 monorepo 中的所有子项目
+packages:
+  - 'frontend'    # Vue 前端项目
+  - 'worker'      # Hono + Cloudflare Workers 项目

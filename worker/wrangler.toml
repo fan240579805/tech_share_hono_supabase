@@ -1,0 +1,24 @@
+# Cloudflare Workers 配置文件
+# 文档: https://developers.cloudflare.com/workers/wrangler/configuration/
+
+# Worker 名称（部署后的标识符）
+name = "hono-chat-worker"
+
+# 兼容性日期（使用最新的 Workers 运行时特性）
+compatibility_date = "2024-01-01"
+
+# 主入口文件
+main = "src/index.ts"
+
+# 兼容性标志
+compatibility_flags = ["nodejs_compat"]
+
+# 环境变量（生产环境）
+# 注意: 敏感信息应使用 wrangler secret 命令设置，而不是直接写在这里
+# 示例: wrangler secret put SUPABASE_URL
+# [vars]
+# 这里可以放非敏感的环境变量
+
+# 本地开发配置
+[dev]
+port = 8787  # 本地开发服务器端口

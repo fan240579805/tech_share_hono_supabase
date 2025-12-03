@@ -1,0 +1,41 @@
+# 依赖目录
+node_modules/
+.pnpm-store/
+
+# 构建输出
+dist/
+.output/
+.vercel/
+.netlify/
+
+# 环境变量文件（包含敏感信息）
+.env
+.env.local
+.env.*.local
+.dev.vars
+
+# 编辑器配置
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 日志文件
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Cloudflare Workers
+.wrangler/
+worker-configuration.d.ts
+
+# 临时文件
+*.tmp
+.cache/
